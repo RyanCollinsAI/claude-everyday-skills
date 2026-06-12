@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-everyday-skills",
+  "description": "A curated set of everyday Claude Code skills for real life: humanize writing, get grilled on a plan, learn any topic, spec out an idea, find recipes, check sports scores, and save tokens.",
+  "owner": {
+    "name": "Ryan Collins"
+  },
+  "plugins": [
+    {
+      "name": "everyday-skills",
+      "description": "Seven general-purpose skills: humanizer (make writing sound human), grill-me (stress-test a plan), learn (personal tutor for any topic), spec-developer-v2 (turn an idea into a plan), caveman (token-saving brief mode), recipe-goat (best version of any recipe), and espn (live sports scores).",
+      "source": "./plugins/everyday-skills",
+      "category": "productivity",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ryan Collins"
+      }
+    }
+  ]
+}

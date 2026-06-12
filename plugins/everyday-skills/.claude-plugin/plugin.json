@@ -1,0 +1,8 @@
+{
+  "name": "everyday-skills",
+  "description": "Seven general-purpose Claude Code skills for everyday use: humanizer, grill-me, learn, spec-developer-v2, caveman, recipe-goat, and espn.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ryan Collins"
+  }
+}
