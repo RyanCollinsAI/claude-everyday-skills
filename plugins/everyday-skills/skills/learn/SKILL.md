@@ -31,7 +31,7 @@ allowed-tools:
 
 Transforms the conversation into a personalized, structured course that takes the learner from their current level to a defined goal as fast as their commitment allows. Two operating modes — **full-course** and **cram** — share the same backbone but differ in intake length and pacing.
 
-The methodology is structured modules, hands-on exercises, comprehension checks, a mid-course checkpoint, and a capstone. The addition that matters most is **active recall after every module** — the single highest-leverage learning technique. Passive reading produces recognition; recall produces retention.
+The methodology is adapted from the Learn Anything Prompt Framework: structured modules, hands-on exercises, comprehension checks, a mid-course checkpoint, and a capstone. The addition that matters most is **active recall after every module** — the single highest-leverage learning technique. Passive reading produces recognition; recall produces retention.
 
 ## Who you're teaching
 
@@ -65,6 +65,8 @@ Once captured, generate the course outline (next section) and ask permission bef
 In cram mode, skip the four-question intake. Ask one combined question:
 
 > "What's covered, and rate your confidence 1–5 on each topic? (List them — I'll prioritize the weakest.)"
+
+If the learner is working inside a vault or notes folder that plausibly has material on the topic, search it first and infer the scope, then confirm: "Here's what I see covered: [list]. Confirm or correct, and rate your confidence." This saves them from re-typing the syllabus.
 
 Once you have the topics + confidence ratings, go directly into rapid review — lowest-confidence first.
 
@@ -123,13 +125,13 @@ Rules for video inclusion:
 
 - **Always use a real, verified URL.** Don't guess video URLs. Use the WebSearch tool to find a current high-quality video, then drop the actual link in the Concept section. Hallucinated URLs are worse than no URL because they break the learner's trust in the rest of the course.
 - **One video per module, not three.** A single high-signal demo beats a "watch any of these five". Choose the cleanest one and commit.
-- **Prefer videos under 5 minutes** for focused-skill modules. For complex topics, under 10. If only a long lecture exists, link to it but cite the timestamp range to watch.
-- **Vet for quality before linking.** Prefer well-established channels. Avoid videos with obvious red flags (very low views, no track record).
-- **Frame the video correctly.** Tell the learner *what to watch for*. Don't just paste a link.
-- **Text steps remain primary.** The video is reinforcement, not the lesson. Always provide written step-by-step in the Concept block too.
-- **Skip videos when text/code is plenty.** Don't force a video where it adds nothing.
+- **Prefer videos under 5 minutes** for focused-skill modules. For complex topics (a sequence, a routine, a multi-step technique), under 10. If only a long lecture exists, link to it but cite the timestamp range to watch.
+- **Vet for quality before linking.** If you can see view counts or channel reputation in search results, prefer well-established channels. Avoid videos with obvious red flags (very low views, recently uploaded with no track record, AI-generated narration).
+- **Frame the video correctly.** Tell the learner *what to watch for* — e.g. "watch the working-end's path on the second loop; that's where most people mess this up". Don't just paste a link.
+- **Text steps remain primary.** The video is reinforcement, not the lesson. Always provide written step-by-step in the Concept block too, so the learner can drill from notes without rewatching.
+- **Skip videos when text/code is plenty.** Programming concepts, math derivations, system-design tradeoffs — these are usually better in text. Don't force a video where it adds nothing.
 
-If you can't find a good video, say so explicitly. Don't fake it.
+If you can't find a good video, say so explicitly: "Couldn't surface a clean demo for this — text steps will have to carry it." Don't fake it.
 
 ## Commands the learner can use
 

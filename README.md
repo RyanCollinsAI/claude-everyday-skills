@@ -7,7 +7,7 @@ A small, curated marketplace of general-purpose [Claude Code](https://claude.com
 | Skill | What it does | Try saying |
 |-------|--------------|------------|
 | **humanizer** | Rewrites text so it sounds like a person wrote it, not AI. Strips the tells (em dashes, "delve", rule-of-three, etc.). | "humanize this email" |
-| **grill-me** | Interviews you about a plan or decision until it's airtight, one question at a time. | "grill me on this idea" |
+| **grill-me** | Interviews you about a plan or decision until it's airtight, a full round of questions at a time. | "grill me on this idea" |
 | **learn** | Your personal tutor. Builds a structured course on any topic, with quizzes that make it stick. Has a fast "cram" mode for exams. | "teach me how to use Excel pivot tables" |
 | **spec-developer-v2** | Turns a vague idea into a clear, written plan by asking sharp questions. | "help me spec out this idea" |
 | **caveman** | A brief, compressed reply mode that saves time and tokens. | "use caveman mode" |
@@ -33,5 +33,5 @@ Then restart Claude Code (or start a new chat) and the skills are live. You don'
 ## Credits
 
 - `humanizer` is based on Wikipedia's "Signs of AI writing" guide.
-- `recipe-goat` (Recipe Goat) and `espn` are [Printing Press](https://github.com/mvanhorn/printing-press-library) CLIs by Matt Van Horn and Trevin Chow, redistributed here under their original Apache-2.0 license (preserved in each skill's `SKILL.md`).
+- `recipe-goat` (Recipe Goat) and `espn` are [Printing Press](https://github.com/mvanhorn/printing-press-library) CLIs by Matt Van Horn and Trevin Chow, redistributed here under their original Apache-2.0 license. A full copy of that license sits in each of those two skill folders, and the `author` and `license` fields stay in each `SKILL.md`.
 - `grill-me`, `spec-developer-v2`, `caveman`, and `learn` are bundled under the MIT license (see `LICENSE`).
